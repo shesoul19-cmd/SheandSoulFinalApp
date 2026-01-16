@@ -9,6 +9,7 @@ object RetrofitClient {
     private const val BASE_URL = "https://sheandsoulrender-jxkv.onrender.com"
 
     // Pass the ViewModel to get the token
+
     fun getInstance(authViewModel: AuthViewModel): ApiService {
         val okHttpClient = OkHttpClient.Builder()
             .addInterceptor(AuthInterceptor(authViewModel)) // <-- Add the interceptor
